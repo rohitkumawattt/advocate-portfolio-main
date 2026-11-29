@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Office contact information for Advocate Gagan Yadav.">
+    <meta name="theme-color" content="#101c2c">
+    <title>Contact | Gagan Yadav, Advocate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body data-page="contact">
+    <div id="site-header"></div>
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-image"
+                style="background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85')">
+            </div>
+            <div class="container page-hero-content">
+                <p class="eyebrow gold-text">OFFICE INFORMATION</p>
+                <h1>Contact <em>the office</em></h1>
+                <p>Office contact details and a channel for general enquiries.</p>
+                <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+            </div>
+        </section>
+        <section class="section section-cream">
+            <div class="container contact-layout">
+                <div class="contact-details reveal">
+                    <p class="eyebrow">GET IN TOUCH</p>
+                    <h2>Office <em>details</em></h2>
+                    <p class="muted">Please use the verified office contact information below. Replace all sample
+                        details before publishing.</p>
+                    <div class="contact-item"><span class="icon-box"><i data-lucide="map-pin"></i></span>
+                        <div>
+                            <h3>Office address</h3>
+                            <p>123, Legal Chambers,<br>Jaipur, Rajasthan – 302001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item"><span class="icon-box"><i data-lucide="phone"></i></span>
+                        <div>
+                            <h3>Telephone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item"><span class="icon-box"><i data-lucide="mail"></i></span>
+                        <div>
+                            <h3>Email</h3>
+                            <p>office@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item"><span class="icon-box"><i data-lucide="clock-3"></i></span>
+                        <div>
+                            <h3>Office hours</h3>
+                            <p>Monday – Saturday · 10:00 AM – 6:00 PM<br><small>Confirm actual office timings.</small>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder"><i data-lucide="map"></i><span>Google Maps embed can be added
+                            here<br><small>Use the verified office location.</small></span></div>
+                </div>
+                <div class="form-card reveal delay-1">
+                    <p class="eyebrow">GENERAL ENQUIRY</p>
+                    <h2>Send a <em>message</em></h2>
+                    <p class="muted">Please do not include confidential, sensitive or time-critical case information in
+                        this form.</p>
+                    <form id="contact-form" novalidate>
+                        <label for="name">Full name</label><input id="name" name="name" type="text"
+                            placeholder="Your full name" required minlength="2">
+                        <label for="email">Email address</label><input id="email" name="email" type="email"
+                            placeholder="you@example.com" required>
+                        <label for="phone">Phone number</label><input id="phone" name="phone" type="tel"
+                            placeholder="+91" pattern="[0-9+() -]{8,18}" required>
+                        <label for="subject">Subject</label><input id="subject" name="subject" type="text"
+                            placeholder="General enquiry" required>
+                        <label for="message">Message</label><textarea id="message" name="message" rows="5"
+                            placeholder="Write your general enquiry..." required minlength="10"></textarea>
+                        <label class="consent"><input type="checkbox" id="consent" required><span>I understand this form
+                                is for general office enquiries and does not create an advocate-client
+                                relationship.</span></label>
+                        <button class="btn btn-gold form-submit" type="submit">Submit enquiry <i
+                                data-lucide="arrow-up-right"></i></button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+</body>
+
+</html>
